@@ -1,0 +1,32 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\Form1.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmUyeIslemleri.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmOdunc.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmPersonelIslemleri.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmUyeGiris.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\Properties\\Resources.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmUyePaneli.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmAdminPaneli.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmIadeIslemi.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmOduncVer.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmPersonelPaneli.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmPersonelGiris.resx",
+    "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmKitapIslemleri.resx"
+  ],
+  "ExpandedProjects": [],
+  "EnableSpellChecker": true,
+  "ColumnOrder": [
+    "name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "file-path",
+    "file-name"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-value"
+  ]
+}

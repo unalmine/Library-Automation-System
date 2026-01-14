@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF4ADAA-2C56-4D67-AEB6-48E60A3BDD16}|KutuphaneOtomasyonu2.csproj|c:\\users\\mineu\\desktop\\kutuphaneotomasyonu2\\frmoduncver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FEF4ADAA-2C56-4D67-AEB6-48E60A3BDD16}|KutuphaneOtomasyonu2.csproj|solutionrelative:frmoduncver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FEF4ADAA-2C56-4D67-AEB6-48E60A3BDD16}|KutuphaneOtomasyonu2.csproj|C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\frmoduncver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{FEF4ADAA-2C56-4D67-AEB6-48E60A3BDD16}|KutuphaneOtomasyonu2.csproj|solutionrelative:frmoduncver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmOduncVer.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmOduncVer.cs",
+              "RelativeDocumentMoniker": "FrmOduncVer.cs",
+              "ToolTip": "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmOduncVer.cs [Design]",
+              "RelativeToolTip": "FrmOduncVer.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:40:06.215Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FrmOduncVer.cs",
+              "DocumentMoniker": "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmOduncVer.cs",
+              "RelativeDocumentMoniker": "FrmOduncVer.cs",
+              "ToolTip": "C:\\Users\\mineu\\Desktop\\KutuphaneOtomasyonu2\\FrmOduncVer.cs",
+              "RelativeToolTip": "FrmOduncVer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGgAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-17T20:28:23.598Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
